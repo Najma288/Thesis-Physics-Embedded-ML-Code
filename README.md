@@ -1,0 +1,1 @@
+Run this code on a GPU to see the models evaluation on the phsyics simulated dataset based off the 6G reconfigurable metasurface for tuning a stopband. This shows how accurate it can classify the stopband in the filtered frequency ranges for the given metasurface dimensions and also shows how accurate it can predict to correct stopband.
